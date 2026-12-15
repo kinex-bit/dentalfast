@@ -58,5 +58,4 @@ En muchos consultorios odontológicos pequeños, las citas se agendan por llamad
 - Integrantes: Parra Andrade Emily, Espin Lino Domenica
 - Curso: 2do Info A
 - Fecha: 15/12/2026
-- Curso / módulo:
-- Fecha:
+- Curso / módulo
