@@ -1,4 +1,4 @@
-# DentaTurnos – Sistema de turnos o reservas para un Consultorio Odontológico
+# DentalFast – Sistema de turnos o reservas para un Consultorio Odontológico
 
 Aplicación que permite a los pacientes de un consultorio odontológico reservar y gestionar sus citas, y al odontólogo o recepcionista administrar la agenda sin cruces de horario.
 
@@ -12,7 +12,7 @@ En muchos consultorios odontológicos pequeños, las citas se agendan por llamad
 - Duración mal calculada: un tratamiento largo (endodoncia, ortodoncia) ocupa más tiempo que una limpieza o una consulta.
 - Falta de un historial ordenado de citas por paciente.
 
-**DentaTurnos** centraliza las reservas: el paciente elige el tipo de atención, la fecha y un horario libre, y el consultorio controla su agenda considerando la duración de cada tratamiento.
+**DentalFast** centraliza las reservas: el paciente elige el tipo de atención, la fecha y un horario libre, y el consultorio controla su agenda considerando la duración de cada tratamiento.
 
 ## 2. Análisis de requerimientos
 
