@@ -50,12 +50,15 @@ En muchos consultorios odontológicos pequeños, las citas se agendan por llamad
 
 ## 4. Tecnologías
 
-- Lenguaje: _(por definir)_
-- Base de datos: _(por definir)_
+- Lenguaje: por definir
+- Base de datos: por definir
 - Herramientas: Git, GitHub
 
 ## 5. Autor
-
-- Nombre:
+- Integrantes:
+  Parra Andrade Emily
+  Espin Lino Domenica
+- Curso: 2do Info A
+- Fecha: 15/12/2026
 - Curso / módulo:
 - Fecha:
