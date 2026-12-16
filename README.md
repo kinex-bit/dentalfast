@@ -59,5 +59,3 @@ En muchos consultorios odontológicos pequeños, las citas se agendan por llamad
 - Curso: 2do Info A
 - Fecha: 15/12/2026
 
-Curso /: 2do Info A
-
