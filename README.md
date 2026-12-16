@@ -45,8 +45,9 @@ En muchos consultorios odontológicos pequeños, las citas se agendan por llamad
 - **Recepcionista / Odontólogo (administrador):** configura tratamientos y horarios, y controla la agenda.
 
 ## 3. Diagrama de flujo de la aplicación
+<img width="1842" height="2567" alt="diagrama_flujo" src="https://github.com/user-attachments/assets/772049fd-5751-4908-a13d-9259fcc7fd8b" />
 
-![Diagrama de flujo de la aplicación](docs/diagrama_flujo.png)
+
 
 ## 4. Tecnologías
 
